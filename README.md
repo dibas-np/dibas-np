@@ -27,46 +27,6 @@
 
 ---
 
-## 🚀 Products I've Built
-
-### 💰 Khatapana
-
-Financial management and accounting platform for individuals and businesses.
-
-**Stack:** Django · Next.js · PostgreSQL · AWS · REST APIs · Stripe · eSewa · Khalti
-
----
-
-### 🎓 IELTS Pulse
-
-AI-powered IELTS preparation platform covering writing, speaking, evaluation, and practice.
-
-**Stack:** Astro · Next.js · TypeScript · OpenAI · Vapi · Vercel
-
----
-
-### 💼 SalaryInBox
-
-Salary intelligence platform for discovering, comparing, and understanding compensation data.
-
-**Stack:** Next.js · TypeScript · PostgreSQL · Supabase
-
----
-
-### 🎓 BestForStudies
-
-Education platform focused on helping students discover and evaluate study opportunities.
-
-**Stack:** Next.js · TypeScript · PostgreSQL · Drizzle · Better Auth · tRPC
-
----
-
-> Most of my production work is private, but I publish experiments, tools, and projects whenever I can.
-
-**[→ Explore my repositories](https://github.com/dibas-np?tab=repositories)**
-
----
-
 ## 🛠️ What I Work On
 
 ### Product Engineering
