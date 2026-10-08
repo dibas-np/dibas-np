@@ -1,11 +1,9 @@
-### Hi, I'm [Dibas](https://www.dibassigdel.com.np/) 👋
+### Hey, I'm Dibas.
 
-Software engineer building production SaaS across fintech, payroll, and education, from idea to production.
+I build web apps and SaaS products end to end, from first idea to running in production. I've shipped a handful across payroll, fintech, and education, plus [NepalKit](https://github.com/dibas-np/NepalKit) on the side.
 
-Tech Lead at **Finnove Technologies** · Co-founder & CTO at **LIMstudio** · Founding engineer at **Khatapana**
+I'm happiest getting something from zero to launched, or getting a stuck project moving again.
 
-**Products I've built:** [Khatapana](https://khatapana.com) · [SalaryInBox](https://salaryinbox.com) · [MySalarySlip](https://accounts.mysalaryslip.com) · [IELTS Pulse](https://ieltspulse.com) · [BestForStudies](https://www.bestforstudies.com)
+**Stack:** TypeScript · Next.js · React · Tanstack · Node.js · Python · Django · PostgreSQL · Redis · Docker · AWS · Cloudflare 
 
-**Stack:** TypeScript · Next.js · React · Node.js · Django · PostgreSQL · AWS · Cloudflare
-
-[Website](https://www.dibassigdel.com.np/) · [LinkedIn](https://www.linkedin.com/in/dibassigdel) · [hello@dibassigdel.com.np](mailto:hello@dibassigdel.com.np)
+→ [hello@dibassigdel.com.np](mailto:hello@dibassigdel.com.np)
